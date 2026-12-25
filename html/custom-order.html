@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صممي طلبك | Rawnaq</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">منتجاتنا</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <a href="customize.html" class="back-button">رجوع ←</a>
+
+    <main class="custom-order-section">
+
+        <h1>صممي قطعتك بنفسك</h1>
+        <p>اختاري التفاصيل اللي تناسب ذوقك، وخلي قطعتك مميزة.</p>
+
+        <div class="custom-order-container">
+
+            <div class="custom-order-preview">
+                <div id="productDrawing" class="custom-order-drawing">
+                    <!-- رسمة المنتج هتظهر هنا -->
+                </div>
+
+                <h2 id="productName">المنتج</h2>
+            </div>
+
+            <div class="custom-order-options">
+
+                <div class="custom-option">
+                    <h3>اختاري اللون</h3>
+
+                    <div class="color-options" id="colorOptions">
+                        <!-- الألوان هتظهر هنا -->
+                    </div>
+
+                    <p>اللون المختار: <span id="selectedColor">لم يتم الاختيار</span></p>
+                   
+<div class="material-info">
+    <h3>الخامة المستخدمة</h3>
+    <div id="materialOptions"></div>
+</div>
+                <div class="custom-option">
+                    <h3>الكمية</h3>
+                    <input type="number" id="quantity" min="1" value="1">
+                </div>
+
+                <div class="custom-option">
+                    <h3>ملاحظات إضافية</h3>
+                    <textarea id="customerNotes" placeholder="اكتبي أي تفاصيل أو تعديلات تحبيها..."></textarea>
+                </div>
+
+                <button type="button" id="addToOrder">تأكيد التصميم</button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="../js/custom-order.js"></script>
+
+</body>
+</html>
